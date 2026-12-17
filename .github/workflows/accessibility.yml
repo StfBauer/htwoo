@@ -91,7 +91,7 @@ jobs:
             }
 
   accessibility-summary:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: accessibility-tests
     if: always()
     
