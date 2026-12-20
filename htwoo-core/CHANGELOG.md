@@ -1,4 +1,4 @@
-## Unreleased
+## 2.10.0 (2026-12-20)
 
 hTWOo Core's own style guide and htwoo.io's `/htwoo-core/` now run on Pattern Dump. The CSS is unchanged; the patterns package gains JSON schemas for its data and deprecates its Pattern Lab tools.
 
