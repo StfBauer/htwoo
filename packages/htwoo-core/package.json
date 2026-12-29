@@ -31,7 +31,8 @@
     "legacy",
     "lib",
     "index.js",
-    "index.d.ts"
+    "index.d.ts",
+    "CHANGELOG.md"
   ],
   "patternDump": {
     "styles": {
@@ -62,14 +63,15 @@
     ]
   },
   "author": "Stefan Bauer (@stfbauer)",
-  "homepage": "https://lab.n8d.studio/htwoo/",
+  "homepage": "https://htwoo.io/",
   "funding": "https://github.com/sponsors/StfBauer",
   "bugs": {
     "url": "https://github.com/n8design/htwoo/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/n8design/htwoo"
+    "url": "https://github.com/n8design/htwoo",
+    "directory": "packages/htwoo-core"
   },
   "license": "MIT",
   "devDependencies": {
